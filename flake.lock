@@ -3,11 +3,11 @@
     "manager": {
       "flake": false,
       "locked": {
-        "lastModified": 1785660904,
-        "narHash": "sha256-1QwmuN567V3pZioqhgihoRJQRSTXpEu9RrSQTxb/XwA=",
+        "lastModified": 1785663860,
+        "narHash": "sha256-mnU/P+aDD3rJ3V9MDrXVdTOUlhuU+5iTpbVSzTMkQOQ=",
         "ref": "refs/heads/main",
-        "rev": "0047304f7a3374432ec80bb65230f32d1180ba2e",
-        "revCount": 43,
+        "rev": "e29df2798823d20551bd5d5a7cc05e2ce3caa47c",
+        "revCount": 44,
         "type": "git",
         "url": "https://github.com/selfprivacy-over-alternative-nets/Manager-Ubuntu-SelfPrivacy-Over-alternative-nets.git"
       },
