@@ -3,11 +3,11 @@
     "manager": {
       "flake": false,
       "locked": {
-        "lastModified": 1791656470,
-        "narHash": "sha256-H/+ydfuteYGhu88gPOBGxpiCDmGLW4osFUhtkUse/q8=",
+        "lastModified": 1796863052,
+        "narHash": "sha256-N1zTI3ZfBUB1qxPQNvMA2n8yLUASbnTr5EIkcmcSvkU=",
         "ref": "refs/heads/main",
-        "rev": "9c39ec12e03c32832c651a309421ba9ba15fab65",
-        "revCount": 67,
+        "rev": "a8ea8f007e426311d538f0dab04d4c9c26b6a9f6",
+        "revCount": 83,
         "type": "git",
         "url": "https://github.com/selfprivacy-over-alternative-nets/Manager-Ubuntu-SelfPrivacy-Over-alternative-nets.git"
       },
@@ -18,27 +18,27 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1770464364,
-        "narHash": "sha256-z5NJPSBwsLf/OfD8WTmh79tlSU8XgIbwmk6qB1/TFzY=",
+        "lastModified": 1795370043,
+        "narHash": "sha256-s/0jq8usZtLVOolYBwmyUmd3JsfAu7w3FU+a0dgMqSY=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "23d72dabcb3b12469f57b37170fcbc1789bd7457",
+        "rev": "0dc498bfe49baeb18b0f9891e800b53bb2603193",
         "type": "github"
       },
       "original": {
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "23d72dabcb3b12469f57b37170fcbc1789bd7457",
+        "rev": "0dc498bfe49baeb18b0f9891e800b53bb2603193",
         "type": "github"
       }
     },
     "nixpkgs_2": {
       "locked": {
-        "lastModified": 1784011430,
-        "narHash": "sha256-lDebytrYdd47IBLwvNOD+6AGeoqZ78CIKlp70hzW280=",
+        "lastModified": 1795370043,
+        "narHash": "sha256-s/0jq8usZtLVOolYBwmyUmd3JsfAu7w3FU+a0dgMqSY=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "8eeec934ae0dbeca3d7868c059568a65c08b2fc3",
+        "rev": "0dc498bfe49baeb18b0f9891e800b53bb2603193",
         "type": "github"
       },
       "original": {
@@ -60,11 +60,11 @@
         "nixpkgs": "nixpkgs_2"
       },
       "locked": {
-        "lastModified": 1791656439,
-        "narHash": "sha256-7DYg5qCY0xEwOmCD6PN8Aee1TL/MpoxbWkwwAiC7Z84=",
+        "lastModified": 1796862048,
+        "narHash": "sha256-qUJJ6CO6sD9ZJxTXKGT6A28Kw378Zzeu/OAxjEVGH4s=",
         "ref": "tor-support",
-        "rev": "5d8117d0de305de7686ed85a65e214cc572f0281",
-        "revCount": 2034,
+        "rev": "5fe07d5ecf23ebf06df7c144955767dd6fa59b52",
+        "revCount": 2120,
         "type": "git",
         "url": "https://github.com/selfprivacy-over-alternative-nets/selfprivacy-api.git"
       },
