@@ -275,6 +275,7 @@ in
         environment = {
           HOME = "/root";
           PYTHONUNBUFFERED = "1";
+          SELFPRIVACY_USERS = "json";   # no Kanidm here, as in Manager's selfprivacy-tor-core.nix (dev-dashboard req 207)
         };
         path = with pkgs; [
           coreutils
@@ -302,6 +303,7 @@ in
         environment = {
           HOME = "/root";
           PYTHONUNBUFFERED = "1";
+          SELFPRIVACY_USERS = "json";   # no Kanidm here, as in Manager's selfprivacy-tor-core.nix (dev-dashboard req 207)
         };
         path = with pkgs; [
           coreutils

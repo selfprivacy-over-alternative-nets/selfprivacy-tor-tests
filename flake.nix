@@ -5,7 +5,7 @@
     # Pinned to the SAME nixpkgs the deployed backend builds from
     # (Manager/backend/flake.lock), so the L2 VM boots the same nixpkgs as production instead of
     # drifting on nixos-26.05. Bump this rev whenever the backend's nixpkgs pin changes.
-    nixpkgs.url = "github:NixOS/nixpkgs/0dc498bfe49baeb18b0f9891e800b53bb2603193";
+    nixpkgs.url = "github:NixOS/nixpkgs/02c2b5b48355961ddce5bb2b7d5dd1a56449ed65";
 
     selfprivacy-api = {
       url = "git+https://github.com/selfprivacy-over-alternative-nets/selfprivacy-api.git?ref=tor-support";
